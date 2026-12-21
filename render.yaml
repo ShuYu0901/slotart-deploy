@@ -7,6 +7,7 @@ services:
     name: slotart-games
     runtime: node
     plan: free
+    region: singapore
     buildCommand: npm ci --prefix candy && npm ci --prefix void && npm ci --prefix gateway
     startCommand: node gateway/index.js
     healthCheckPath: /health
