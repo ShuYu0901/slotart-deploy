@@ -21,6 +21,7 @@ $(".playBtn").on("click", function() {
             const g = games.find(x => x.gameName === gameName);
             const src = (g && g.url) ? g.url : `./${gameName}/index.html`;
             $(".iframeWrapper").append(`<iframe id="gameFrame" src="${src}#token=${gameToken}"></iframe>`);
+            isLandscape(); // iframe 是非同步加進來的，要在這之後才套用尺寸/縮放
             setTimeout(() => $("#gameFrame").css("opacity", "1"), 200);
         });
     }
