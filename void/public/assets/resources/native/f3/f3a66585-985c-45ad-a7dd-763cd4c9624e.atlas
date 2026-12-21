@@ -1,0 +1,223 @@
+
+Collect.png
+size: 1024,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shadow
+  rotate: false
+  xy: 0, 2070
+  size: 228, 233
+  orig: 228, 233
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 653, 1683
+  size: 242, 249
+  orig: 242, 249
+  offset: 0, 0
+  index: -1
+dot
+  rotate: false
+  xy: 296, 2920
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 198, 2920
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+burst
+  rotate: false
+  xy: 0, 0
+  size: 615, 758
+  orig: 615, 758
+  offset: 0, 0
+  index: -1
+coinRim
+  rotate: false
+  xy: 514, 760
+  size: 403, 421
+  orig: 403, 421
+  offset: 0, 0
+  index: -1
+coinEdge
+  rotate: false
+  xy: 395, 1274
+  size: 401, 393
+  orig: 401, 393
+  offset: 0, 0
+  index: -1
+coinSide
+  rotate: false
+  xy: 0, 1274
+  size: 393, 407
+  orig: 393, 407
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 0, 1683
+  size: 393, 385
+  orig: 393, 385
+  offset: 0, 0
+  index: -1
+shine_body0
+  rotate: false
+  xy: 230, 2070
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body1
+  rotate: false
+  xy: 428, 2070
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body2
+  rotate: false
+  xy: 626, 2070
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body3
+  rotate: false
+  xy: 824, 2070
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body4
+  rotate: false
+  xy: 0, 2305
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body5
+  rotate: false
+  xy: 198, 2305
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body6
+  rotate: false
+  xy: 396, 2305
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body7
+  rotate: false
+  xy: 594, 2305
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body8
+  rotate: false
+  xy: 792, 2305
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_body9
+  rotate: false
+  xy: 0, 2510
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face0
+  rotate: false
+  xy: 198, 2510
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face1
+  rotate: false
+  xy: 396, 2510
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face2
+  rotate: false
+  xy: 594, 2510
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face3
+  rotate: false
+  xy: 792, 2510
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face4
+  rotate: false
+  xy: 0, 2715
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face5
+  rotate: false
+  xy: 198, 2715
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face6
+  rotate: false
+  xy: 396, 2715
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face7
+  rotate: false
+  xy: 594, 2715
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face8
+  rotate: false
+  xy: 792, 2715
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+shine_face9
+  rotate: false
+  xy: 0, 2920
+  size: 196, 203
+  orig: 196, 203
+  offset: 0, 0
+  index: -1
+rays
+  rotate: false
+  xy: 0, 760
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+ring
+  rotate: false
+  xy: 395, 1683
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

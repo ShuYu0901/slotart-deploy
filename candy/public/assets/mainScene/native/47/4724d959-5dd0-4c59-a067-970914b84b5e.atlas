@@ -1,0 +1,153 @@
+
+background_all.png
+size: 1723,387
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FG_1
+  rotate: true
+  xy: 1251, 2
+  size: 127, 110
+  orig: 127, 110
+  offset: 0, 0
+  index: -1
+FG_2
+  rotate: false
+  xy: 1455, 135
+  size: 118, 62
+  orig: 119, 64
+  offset: 0, 1
+  index: -1
+FG_3
+  rotate: false
+  xy: 968, 198
+  size: 325, 187
+  orig: 326, 187
+  offset: 1, 0
+  index: -1
+FG_5
+  rotate: false
+  xy: 968, 10
+  size: 80, 40
+  orig: 80, 40
+  offset: 0, 0
+  index: -1
+FG_6
+  rotate: false
+  xy: 1295, 131
+  size: 158, 101
+  orig: 159, 101
+  offset: 1, 0
+  index: -1
+F_G
+  rotate: false
+  xy: 968, 52
+  size: 281, 144
+  orig: 281, 145
+  offset: 0, 1
+  index: -1
+MG_10
+  rotate: false
+  xy: 1457, 199
+  size: 139, 56
+  orig: 139, 56
+  offset: 0, 0
+  index: -1
+MG_11
+  rotate: true
+  xy: 1501, 14
+  size: 119, 72
+  orig: 119, 72
+  offset: 0, 0
+  index: -1
+MG_12
+  rotate: false
+  xy: 1363, 19
+  size: 136, 110
+  orig: 140, 112
+  offset: 4, 2
+  index: -1
+MG_13
+  rotate: false
+  xy: 1050, 25
+  size: 79, 25
+  orig: 80, 26
+  offset: 1, 0
+  index: -1
+MG_14
+  rotate: false
+  xy: 1575, 109
+  size: 120, 76
+  orig: 120, 80
+  offset: 0, 0
+  index: -1
+MG_15
+  rotate: false
+  xy: 1295, 234
+  size: 160, 151
+  orig: 160, 154
+  offset: 0, 1
+  index: -1
+background_FG
+  rotate: true
+  xy: 485, 204
+  size: 181, 481
+  orig: 181, 481
+  offset: 0, 0
+  index: -1
+background_MG
+  rotate: true
+  xy: 485, 21
+  size: 181, 481
+  orig: 181, 481
+  offset: 0, 0
+  index: -1
+transition_7
+  rotate: true
+  xy: 1575, 28
+  size: 79, 117
+  orig: 83, 117
+  offset: 0, 0
+  index: -1
+transition_8
+  rotate: false
+  xy: 1251, 131
+  size: 36, 65
+  orig: 42, 69
+  offset: 1, 4
+  index: -1
+transition_9
+  rotate: true
+  xy: 1598, 204
+  size: 51, 18
+  orig: 51, 18
+  offset: 0, 0
+  index: -1
+transition_background
+  rotate: true
+  xy: 2, 3
+  size: 382, 481
+  orig: 382, 481
+  offset: 0, 0
+  index: -1
+transition_middleCloud
+  rotate: true
+  xy: 1630, 187
+  size: 198, 82
+  orig: 204, 165
+  offset: 4, 83
+  index: -1
+transition_middleStar
+  rotate: true
+  xy: 1457, 257
+  size: 128, 171
+  orig: 128, 172
+  offset: 0, 0
+  index: -1
+transition_star
+  rotate: false
+  xy: 1694, 82
+  size: 27, 25
+  orig: 28, 27
+  offset: 1, 1
+  index: -1

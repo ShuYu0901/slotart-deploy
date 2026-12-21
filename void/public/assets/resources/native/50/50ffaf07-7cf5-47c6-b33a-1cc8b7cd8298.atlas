@@ -1,0 +1,153 @@
+
+Scatter.png
+size: 1024,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shadow
+  rotate: false
+  xy: 0, 2462
+  size: 252, 245
+  orig: 252, 245
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 0, 1670
+  size: 269, 286
+  orig: 269, 286
+  offset: 0, 0
+  index: -1
+dot
+  rotate: false
+  xy: 618, 2462
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 520, 2462
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+aura
+  rotate: false
+  xy: 0, 0
+  size: 621, 603
+  orig: 621, 603
+  offset: 0, 0
+  index: -1
+rim
+  rotate: false
+  xy: 0, 605
+  size: 513, 549
+  orig: 513, 549
+  offset: 0, 0
+  index: -1
+wisp
+  rotate: false
+  xy: 254, 2462
+  size: 264, 218
+  orig: 264, 218
+  offset: 0, 0
+  index: -1
+wispSpark
+  rotate: false
+  xy: 668, 2462
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 514, 1156
+  size: 464, 499
+  orig: 464, 499
+  offset: 0, 0
+  index: -1
+shine0
+  rotate: false
+  xy: 529, 1670
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine1
+  rotate: false
+  xy: 763, 1670
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine2
+  rotate: false
+  xy: 0, 1958
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine3
+  rotate: false
+  xy: 234, 1958
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine4
+  rotate: false
+  xy: 468, 1958
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine5
+  rotate: false
+  xy: 702, 1958
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine6
+  rotate: false
+  xy: 0, 2210
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine7
+  rotate: false
+  xy: 234, 2210
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine8
+  rotate: false
+  xy: 468, 2210
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+shine9
+  rotate: false
+  xy: 702, 2210
+  size: 232, 250
+  orig: 232, 250
+  offset: 0, 0
+  index: -1
+rays
+  rotate: false
+  xy: 0, 1156
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+ring
+  rotate: false
+  xy: 271, 1670
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

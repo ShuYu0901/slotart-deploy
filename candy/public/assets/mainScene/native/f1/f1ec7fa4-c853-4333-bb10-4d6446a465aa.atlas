@@ -1,0 +1,90 @@
+
+BigWin.png
+size: 1884,1701
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BigWin
+  rotate: true
+  xy: 670, 66
+  size: 595, 121
+  orig: 597, 123
+  offset: 1, 1
+  index: -1
+Halo_big
+  rotate: false
+  xy: 1446, 1275
+  size: 436, 424
+  orig: 438, 426
+  offset: 1, 1
+  index: -1
+Halo_large
+  rotate: false
+  xy: 2, 663
+  size: 720, 1036
+  orig: 722, 1038
+  offset: 1, 1
+  index: -1
+Halo_middle
+  rotate: false
+  xy: 1652, 457
+  size: 226, 224
+  orig: 228, 226
+  offset: 1, 1
+  index: -1
+Halo_small
+  rotate: false
+  xy: 1652, 341
+  size: 117, 114
+  orig: 119, 116
+  offset: 1, 1
+  index: -1
+Light_Dots
+  rotate: false
+  xy: 2, 21
+  size: 666, 640
+  orig: 668, 642
+  offset: 1, 1
+  index: -1
+Light_Expand
+  rotate: true
+  xy: 793, 9
+  size: 682, 725
+  orig: 684, 727
+  offset: 1, 1
+  index: -1
+Light_Expand2
+  rotate: false
+  xy: 724, 693
+  size: 720, 1006
+  orig: 722, 1008
+  offset: 1, 1
+  index: -1
+MegaWin
+  rotate: true
+  xy: 1520, 19
+  size: 662, 130
+  orig: 664, 132
+  offset: 1, 1
+  index: -1
+Star_Gold
+  rotate: true
+  xy: 733, 18
+  size: 46, 45
+  orig: 48, 47
+  offset: 1, 1
+  index: -1
+Star_Rainbow
+  rotate: true
+  xy: 670, 2
+  size: 62, 61
+  orig: 64, 63
+  offset: 1, 1
+  index: -1
+SuperWin
+  rotate: true
+  xy: 1520, 683
+  size: 590, 313
+  orig: 592, 315
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,90 @@
+
+EvilLamb.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hornL
+  rotate: false
+  xy: 0, 518
+  size: 183, 144
+  orig: 183, 144
+  offset: 0, 0
+  index: -1
+hornR
+  rotate: false
+  xy: 185, 518
+  size: 187, 135
+  orig: 187, 135
+  offset: 0, 0
+  index: -1
+hoodBack
+  rotate: false
+  xy: 0, 312
+  size: 255, 204
+  orig: 255, 204
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 257, 312
+  size: 218, 201
+  orig: 218, 201
+  offset: 0, 0
+  index: -1
+hood
+  rotate: false
+  xy: 562, 0
+  size: 286, 224
+  orig: 286, 224
+  offset: 0, 0
+  index: -1
+earL
+  rotate: false
+  xy: 485, 518
+  size: 87, 79
+  orig: 87, 79
+  offset: 0, 0
+  index: -1
+earR
+  rotate: false
+  xy: 574, 518
+  size: 97, 75
+  orig: 97, 75
+  offset: 0, 0
+  index: -1
+robe
+  rotate: false
+  xy: 0, 0
+  size: 560, 310
+  orig: 560, 310
+  offset: 0, 0
+  index: -1
+gem
+  rotate: false
+  xy: 374, 518
+  size: 109, 91
+  orig: 109, 91
+  offset: 0, 0
+  index: -1
+gemGlow
+  rotate: false
+  xy: 477, 312
+  size: 176, 176
+  orig: 176, 176
+  offset: 0, 0
+  index: -1
+handR
+  rotate: false
+  xy: 655, 312
+  size: 150, 156
+  orig: 150, 156
+  offset: 0, 0
+  index: -1
+handL
+  rotate: false
+  xy: 807, 312
+  size: 149, 156
+  orig: 149, 156
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,314 @@
+
+Lamb.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+leftUpperArm
+  rotate: false
+  xy: 499, 0
+  size: 166, 180
+  orig: 166, 180
+  offset: 0, 0
+  index: -1
+backCap
+  rotate: false
+  xy: 252, 503
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 0, 0
+  size: 271, 280
+  orig: 271, 280
+  offset: 0, 0
+  index: -1
+leftLowerArm_back
+  rotate: false
+  xy: 682, 503
+  size: 67, 64
+  orig: 67, 64
+  offset: 0, 0
+  index: -1
+chestFur
+  rotate: false
+  xy: 238, 414
+  size: 134, 86
+  orig: 134, 86
+  offset: 0, 0
+  index: -1
+capBandLeft
+  rotate: false
+  xy: 585, 414
+  size: 64, 81
+  orig: 64, 81
+  offset: 0, 0
+  index: -1
+capBandRight
+  rotate: false
+  xy: 0, 503
+  size: 56, 76
+  orig: 56, 76
+  offset: 0, 0
+  index: -1
+rightUpperArm
+  rotate: false
+  xy: 883, 0
+  size: 115, 156
+  orig: 115, 156
+  offset: 0, 0
+  index: -1
+cap
+  rotate: false
+  xy: 777, 414
+  size: 214, 79
+  orig: 214, 79
+  offset: 0, 0
+  index: -1
+leftCap
+  rotate: false
+  xy: 558, 282
+  size: 109, 92
+  orig: 109, 92
+  offset: 0, 0
+  index: -1
+rightCap
+  rotate: false
+  xy: 669, 282
+  size: 198, 88
+  orig: 198, 88
+  offset: 0, 0
+  index: -1
+button
+  rotate: false
+  xy: 341, 581
+  size: 47, 46
+  orig: 47, 46
+  offset: 0, 0
+  index: -1
+leftThumb
+  rotate: false
+  xy: 751, 503
+  size: 37, 64
+  orig: 37, 64
+  offset: 0, 0
+  index: -1
+telescope
+  rotate: false
+  xy: 0, 414
+  size: 236, 87
+  orig: 236, 87
+  offset: 0, 0
+  index: -1
+lensEye
+  rotate: false
+  xy: 307, 581
+  size: 32, 52
+  orig: 32, 52
+  offset: 0, 0
+  index: -1
+lensGlow
+  rotate: false
+  xy: 178, 503
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+leftHand
+  rotate: false
+  xy: 280, 282
+  size: 90, 124
+  orig: 90, 124
+  offset: 0, 0
+  index: -1
+leftLowerArm_front
+  rotate: false
+  xy: 0, 282
+  size: 122, 130
+  orig: 122, 130
+  offset: 0, 0
+  index: -1
+rightSleeve
+  rotate: false
+  xy: 372, 282
+  size: 86, 109
+  orig: 86, 109
+  offset: 0, 0
+  index: -1
+rightLowerArm
+  rotate: false
+  xy: 124, 282
+  size: 154, 128
+  orig: 154, 128
+  offset: 0, 0
+  index: -1
+leftFinger
+  rotate: false
+  xy: 918, 503
+  size: 84, 60
+  orig: 84, 60
+  offset: 0, 0
+  index: -1
+rightFinger
+  rotate: false
+  xy: 596, 503
+  size: 84, 65
+  orig: 84, 65
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 667, 0
+  size: 214, 160
+  orig: 214, 160
+  offset: 0, 0
+  index: -1
+leftEar
+  rotate: false
+  xy: 651, 414
+  size: 124, 80
+  orig: 124, 80
+  offset: 0, 0
+  index: -1
+rightEar
+  rotate: false
+  xy: 58, 503
+  size: 118, 74
+  orig: 118, 74
+  offset: 0, 0
+  index: -1
+leftHorn
+  rotate: false
+  xy: 525, 414
+  size: 58, 82
+  orig: 58, 82
+  offset: 0, 0
+  index: -1
+rightHorn
+  rotate: false
+  xy: 462, 414
+  size: 61, 83
+  orig: 61, 83
+  offset: 0, 0
+  index: -1
+eyeball_left
+  rotate: false
+  xy: 790, 503
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+highlightL
+  rotate: false
+  xy: 530, 581
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+lidL
+  rotate: false
+  xy: 0, 581
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+eyeball_right
+  rotate: false
+  xy: 854, 503
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+highlightR
+  rotate: false
+  xy: 514, 581
+  size: 14, 10
+  orig: 14, 10
+  offset: 0, 0
+  index: -1
+highlightR2
+  rotate: false
+  xy: 543, 581
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+lidR
+  rotate: false
+  xy: 62, 581
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 273, 0
+  size: 224, 204
+  orig: 224, 204
+  offset: 0, 0
+  index: -1
+headShadow
+  rotate: false
+  xy: 455, 503
+  size: 139, 66
+  orig: 139, 66
+  offset: 0, 0
+  index: -1
+band_back
+  rotate: false
+  xy: 322, 503
+  size: 131, 67
+  orig: 131, 67
+  offset: 0, 0
+  index: -1
+band_middle
+  rotate: false
+  xy: 426, 581
+  size: 86, 34
+  orig: 86, 34
+  offset: 0, 0
+  index: -1
+band_front
+  rotate: false
+  xy: 390, 581
+  size: 34, 35
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
+scopeFront
+  rotate: false
+  xy: 374, 414
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+frontEye
+  rotate: false
+  xy: 248, 581
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+frontGlow
+  rotate: false
+  xy: 460, 282
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+eyeball_left_evil
+  rotate: false
+  xy: 124, 581
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+eyeball_right_evil
+  rotate: false
+  xy: 186, 581
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1

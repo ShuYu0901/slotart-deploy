@@ -1,0 +1,24 @@
+# Render Blueprint（全部免費方案）
+#  - slotart-games：一台主機同時跑 Candy 與 Call of the Void（/candy/、/void/）
+#    一台一個月最多 744 小時 < 免費 750 小時，所以可以一直開著不休眠
+#  - slotart-portfolio：作品集靜態網站（不吃上面的時數、不休眠）
+services:
+  - type: web
+    name: slotart-games
+    runtime: node
+    plan: free
+    buildCommand: npm ci --prefix candy && npm ci --prefix void && npm ci --prefix gateway
+    startCommand: node gateway/index.js
+    healthCheckPath: /health
+    envVars:
+      - key: CANDY_MONGODB_URI   # Atlas 連線字串，資料庫名 slotArt
+        sync: false
+      - key: VOID_MONGODB_URI    # Atlas 連線字串，資料庫名 slotArt_CalloftheLamb
+        sync: false
+
+  - type: web
+    name: slotart-portfolio
+    runtime: static
+    rootDir: portfolio
+    buildCommand: ""
+    staticPublishPath: .

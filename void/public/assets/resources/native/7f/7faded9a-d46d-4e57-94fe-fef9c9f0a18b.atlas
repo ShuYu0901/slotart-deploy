@@ -1,0 +1,111 @@
+
+M3.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shadow
+  rotate: false
+  xy: 313, 0
+  size: 180, 241
+  orig: 180, 241
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 495, 0
+  size: 200, 223
+  orig: 200, 223
+  offset: 0, 0
+  index: -1
+dot
+  rotate: false
+  xy: 414, 541
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 316, 541
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 0, 0
+  size: 311, 358
+  orig: 311, 358
+  offset: 0, 0
+  index: -1
+shine0
+  rotate: false
+  xy: 697, 0
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine1
+  rotate: false
+  xy: 855, 0
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine2
+  rotate: false
+  xy: 0, 360
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine3
+  rotate: false
+  xy: 158, 360
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine4
+  rotate: false
+  xy: 316, 360
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine5
+  rotate: false
+  xy: 474, 360
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine6
+  rotate: false
+  xy: 632, 360
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine7
+  rotate: false
+  xy: 790, 360
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine8
+  rotate: false
+  xy: 0, 541
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1
+shine9
+  rotate: false
+  xy: 158, 541
+  size: 156, 179
+  orig: 156, 179
+  offset: 0, 0
+  index: -1

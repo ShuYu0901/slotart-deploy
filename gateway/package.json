@@ -1,0 +1,14 @@
+{
+  "name": "slotart-gateway",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "http-proxy": "^1.18.1"
+  }
+}
