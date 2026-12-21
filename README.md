@@ -1,5 +1,19 @@
 # SlotArt 作品集：雲端部署包
 
+## 線上網址
+
+- 作品集：https://slotart-portfolio.onrender.com
+- Candy：https://slotart-games.onrender.com/candy/
+- Call of the Void：https://slotart-games.onrender.com/void/
+- 健康檢查：https://slotart-games.onrender.com/health（UptimeRobot 每 5 分鐘打一次，讓主機不休眠）
+
+## 之後要更新
+
+Render 是用「公開 repo 網址」建的，**推上 GitHub 後不會自動部署**。要到 Render 的服務頁面按 **Manual Deploy → Deploy latest commit**。
+
+- 改了遊戲或後端：部署 `slotart-games`
+- 改了作品集網站：部署 `slotart-portfolio`
+
 這個資料夾是**複本**，原本的 `00.Web`、`01.Candy`、`02.CalloftheVoid` 都沒有被改動。
 
 | 資料夾 | 內容 | 來源 |
